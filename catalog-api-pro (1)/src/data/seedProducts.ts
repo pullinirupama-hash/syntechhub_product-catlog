@@ -1,0 +1,438 @@
+import { Product } from '../types';
+
+export const SEED_PRODUCTS: Product[] = [
+  {
+    id: 'prod_101',
+    sku: 'AUDIO-ANC-001',
+    name: 'AeroSound Pro Noise-Canceling Headphones',
+    description: 'Premium over-ear wireless headphones with active noise cancellation, custom 40mm drivers, and 35-hour battery life.',
+    category: 'Audio & Wearables',
+    price: 249.99,
+    originalPrice: 299.99,
+    stock: 45,
+    rating: 4.8,
+    reviewCount: 128,
+    tags: ['wireless', 'anc', 'bluetooth', 'premium', 'audio'],
+    imageUrl: 'https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=800&q=80',
+    isFeatured: true,
+    attributes: [
+      { key: 'Connectivity', value: 'Bluetooth 5.3' },
+      { key: 'Battery Life', value: '35 hours' },
+      { key: 'Weight', value: '250g' }
+    ],
+    createdAt: '2026-01-15T10:00:00Z',
+    updatedAt: '2026-02-10T14:20:00Z'
+  },
+  {
+    id: 'prod_102',
+    sku: 'ELEC-DISP-002',
+    name: 'UltraView 27" 4K HDR Monitor',
+    description: 'Ergonomic 4K UHD IPS display with 99% sRGB color gamut, USB-C 65W power delivery, and ultra-thin bezels.',
+    category: 'Electronics',
+    price: 429.00,
+    originalPrice: 499.00,
+    stock: 18,
+    rating: 4.7,
+    reviewCount: 94,
+    tags: ['monitor', '4k', 'display', 'hdr', 'workstation'],
+    imageUrl: 'https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=800&q=80',
+    isFeatured: true,
+    attributes: [
+      { key: 'Resolution', value: '3840 x 2160' },
+      { key: 'Panel Type', value: 'IPS' },
+      { key: 'Refresh Rate', value: '75Hz' }
+    ],
+    createdAt: '2026-01-18T11:30:00Z',
+    updatedAt: '2026-02-12T09:15:00Z'
+  },
+  {
+    id: 'prod_103',
+    sku: 'WEAR-SMART-003',
+    name: 'PulseTrack X Fitness Smartwatch',
+    description: 'Waterproof GPS smartwatch with continuous heart rate monitor, SpO2 sensor, sleep tracking, and 7-day battery life.',
+    category: 'Audio & Wearables',
+    price: 179.50,
+    originalPrice: 199.50,
+    stock: 60,
+    rating: 4.5,
+    reviewCount: 210,
+    tags: ['wearable', 'smartwatch', 'fitness', 'gps', 'health'],
+    imageUrl: 'https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80',
+    isFeatured: false,
+    attributes: [
+      { key: 'Water Resistance', value: '5 ATM (50m)' },
+      { key: 'Display', value: 'AMOLED 1.4"' },
+      { key: 'Compatibility', value: 'iOS & Android' }
+    ],
+    createdAt: '2026-01-20T14:10:00Z',
+    updatedAt: '2026-02-01T11:00:00Z'
+  },
+  {
+    id: 'prod_104',
+    sku: 'HOME-COFFEE-004',
+    name: 'BaristaTouch Compact Espresso Machine',
+    description: '15-bar Italian pump espresso machine with integrated milk frother, rapid thermo-block heating, and touch control panel.',
+    category: 'Home & Smart Living',
+    price: 319.99,
+    originalPrice: 359.99,
+    stock: 12,
+    rating: 4.9,
+    reviewCount: 67,
+    tags: ['coffee', 'espresso', 'kitchen', 'appliance', 'barista'],
+    imageUrl: 'https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?auto=format&fit=crop&w=800&q=80',
+    isFeatured: true,
+    attributes: [
+      { key: 'Pressure', value: '15 Bar' },
+      { key: 'Water Tank', value: '1.8 Liters' },
+      { key: 'Material', value: 'Stainless Steel' }
+    ],
+    createdAt: '2026-01-22T08:45:00Z',
+    updatedAt: '2026-02-15T16:30:00Z'
+  },
+  {
+    id: 'prod_105',
+    sku: 'OFFICE-KEY-005',
+    name: 'KeyCraft Mechanical Wireless Keyboard',
+    description: 'Hot-swappable mechanical keyboard with custom tactile switches, RGB per-key backlighting, and Bluetooth/2.4G dual mode.',
+    category: 'Office Essentials',
+    price: 119.00,
+    stock: 35,
+    rating: 4.6,
+    reviewCount: 156,
+    tags: ['keyboard', 'mechanical', 'wireless', 'rgb', 'office'],
+    imageUrl: 'https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=800&q=80',
+    isFeatured: false,
+    attributes: [
+      { key: 'Switch Type', value: 'Tactile Brown' },
+      { key: 'Layout', value: '75% Compact' },
+      { key: 'Connectivity', value: 'Tri-Mode' }
+    ],
+    createdAt: '2026-01-25T16:00:00Z',
+    updatedAt: '2026-02-18T10:20:00Z'
+  },
+  {
+    id: 'prod_106',
+    sku: 'ELEC-CAM-006',
+    name: 'LumixPro 4K Vlogging Camera Kit',
+    description: 'Compact mirrorless camera with 24.2MP APS-C sensor, flip screen, 4K 60fps video recording, and directional microphone.',
+    category: 'Electronics',
+    price: 799.00,
+    originalPrice: 899.00,
+    stock: 8,
+    rating: 4.8,
+    reviewCount: 42,
+    tags: ['camera', 'vlogging', '4k', 'photography', 'video'],
+    imageUrl: 'https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80',
+    isFeatured: true,
+    attributes: [
+      { key: 'Sensor', value: '24.2 MP APS-C' },
+      { key: 'Video Resolution', value: '4K @ 60fps' },
+      { key: 'Weight', value: '385g' }
+    ],
+    createdAt: '2026-01-28T09:15:00Z',
+    updatedAt: '2026-02-19T13:40:00Z'
+  },
+  {
+    id: 'prod_107',
+    sku: 'FIT-MAT-007',
+    name: 'EcoGrip Extra Thick Yoga & Fitness Mat',
+    description: 'Non-slip eco-friendly TPE foam mat with alignment guides, carrying strap, and dual-textured cushioning.',
+    category: 'Fitness & Outdoor',
+    price: 39.99,
+    originalPrice: 49.99,
+    stock: 85,
+    rating: 4.4,
+    reviewCount: 312,
+    tags: ['yoga', 'fitness', 'mat', 'workout', 'eco-friendly'],
+    imageUrl: 'https://images.unsplash.com/photo-1601925260368-ae2f83cf8b7f?auto=format&fit=crop&w=800&q=80',
+    isFeatured: false,
+    attributes: [
+      { key: 'Thickness', value: '6mm' },
+      { key: 'Dimensions', value: '72" x 24"' },
+      { key: 'Material', value: 'Non-toxic TPE' }
+    ],
+    createdAt: '2026-02-01T12:00:00Z',
+    updatedAt: '2026-02-20T08:00:00Z'
+  },
+  {
+    id: 'prod_108',
+    sku: 'HOME-LAMP-008',
+    name: 'LuminaSmart LED Desk Lamp with Wireless Charger',
+    description: 'Adjustable color temperature desk lamp with eye-care diffuse lighting, 10W fast wireless Qi charger, and auto-dimming.',
+    category: 'Home & Smart Living',
+    price: 59.95,
+    stock: 40,
+    rating: 4.6,
+    reviewCount: 88,
+    tags: ['lamp', 'desk', 'wireless-charger', 'smart-home', 'led'],
+    imageUrl: 'https://images.unsplash.com/photo-1534353436294-0dbd4bdac845?auto=format&fit=crop&w=800&q=80',
+    isFeatured: false,
+    attributes: [
+      { key: 'Power Output', value: '10W Qi Wireless' },
+      { key: 'Brightness Levels', value: '5 Color Modes' },
+      { key: 'Control', value: 'Touch Bar' }
+    ],
+    createdAt: '2026-02-03T15:20:00Z',
+    updatedAt: '2026-02-21T11:10:00Z'
+  },
+  {
+    id: 'prod_109',
+    sku: 'OFFICE-CHAIR-009',
+    name: 'ErgoComfort Mesh Executive Office Chair',
+    description: 'Full breathable mesh ergonomic chair featuring dynamic lumbar support, 3D armrests, and synchro-tilt recline mechanism.',
+    category: 'Office Essentials',
+    price: 289.00,
+    originalPrice: 349.00,
+    stock: 14,
+    rating: 4.7,
+    reviewCount: 175,
+    tags: ['chair', 'ergonomic', 'office', 'furniture', 'mesh'],
+    imageUrl: 'https://images.unsplash.com/photo-1580481072645-022f9a6d8310?auto=format&fit=crop&w=800&q=80',
+    isFeatured: true,
+    attributes: [
+      { key: 'Max Capacity', value: '300 lbs' },
+      { key: 'Recline Angle', value: '90° - 135°' },
+      { key: 'Warranty', value: '5 Years' }
+    ],
+    createdAt: '2026-02-05T10:40:00Z',
+    updatedAt: '2026-02-22T14:00:00Z'
+  },
+  {
+    id: 'prod_110',
+    sku: 'ACC-BAG-010',
+    name: 'NomadPack Waterproof Tech Backpack 22L',
+    description: 'Weatherproof canvas backpack with padded 16" laptop sleeve, hidden anti-theft pocket, and external USB charging port.',
+    category: 'Accessories',
+    price: 89.99,
+    originalPrice: 109.99,
+    stock: 50,
+    rating: 4.5,
+    reviewCount: 140,
+    tags: ['backpack', 'bag', 'travel', 'laptop', 'waterproof'],
+    imageUrl: 'https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=800&q=80',
+    isFeatured: false,
+    attributes: [
+      { key: 'Capacity', value: '22 Liters' },
+      { key: 'Laptop Compartment', value: 'Up to 16" MacBook' },
+      { key: 'Material', value: 'Cordura Nylon' }
+    ],
+    createdAt: '2026-02-07T11:00:00Z',
+    updatedAt: '2026-02-23T09:30:00Z'
+  },
+  {
+    id: 'prod_111',
+    sku: 'AUDIO-SPK-011',
+    name: 'SoundPulse Portable Waterproof Speaker',
+    description: 'Rugged 30W Bluetooth 5.2 speaker with punchy bass, 360-degree sound, IP67 dust/water rating, and 20h playtime.',
+    category: 'Audio & Wearables',
+    price: 79.99,
+    stock: 75,
+    rating: 4.6,
+    reviewCount: 230,
+    tags: ['speaker', 'bluetooth', 'waterproof', 'portable', 'outdoor'],
+    imageUrl: 'https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=800&q=80',
+    isFeatured: false,
+    attributes: [
+      { key: 'Output Power', value: '30W RMS' },
+      { key: 'IP Rating', value: 'IP67 Waterproof' },
+      { key: 'Playtime', value: 'Up to 20 Hours' }
+    ],
+    createdAt: '2026-02-08T13:15:00Z',
+    updatedAt: '2026-02-23T15:00:00Z'
+  },
+  {
+    id: 'prod_112',
+    sku: 'ELEC-HUB-012',
+    name: 'MultiPort 10-in-1 USB-C Docking Station',
+    description: 'Aluminum USB-C hub featuring dual 4K HDMI, Gigabit Ethernet, 100W Power Delivery, SD/TF card reader, and USB 3.2 ports.',
+    category: 'Electronics',
+    price: 69.90,
+    originalPrice: 84.90,
+    stock: 90,
+    rating: 4.7,
+    reviewCount: 185,
+    tags: ['usb-c', 'hub', 'dock', 'adapter', 'macbook'],
+    imageUrl: 'https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?auto=format&fit=crop&w=800&q=80',
+    isFeatured: false,
+    attributes: [
+      { key: 'Pass-through Power', value: '100W PD' },
+      { key: 'Video Output', value: 'Dual 4K @ 60Hz' },
+      { key: 'Ethernet Speed', value: '1000 Mbps' }
+    ],
+    createdAt: '2026-02-10T14:00:00Z',
+    updatedAt: '2026-02-24T10:00:00Z'
+  },
+  {
+    id: 'prod_113',
+    sku: 'HOME-AIR-013',
+    name: 'PureBreeze HEPA Smart Air Purifier',
+    description: '3-stage True HEPA filtration system removing 99.97% of airborne pollutants, pollen, and odor with real-time AQI monitor.',
+    category: 'Home & Smart Living',
+    price: 149.00,
+    originalPrice: 179.00,
+    stock: 22,
+    rating: 4.8,
+    reviewCount: 112,
+    tags: ['air-purifier', 'hepa', 'smart-home', 'clean-air', 'health'],
+    imageUrl: 'https://images.unsplash.com/photo-1585771724684-38269d6639fd?auto=format&fit=crop&w=800&q=80',
+    isFeatured: false,
+    attributes: [
+      { key: 'Coverage Area', value: 'Up to 450 sq ft' },
+      { key: 'Filter Type', value: 'True HEPA H13' },
+      { key: 'Noise Level', value: '22 dB (Sleep Mode)' }
+    ],
+    createdAt: '2026-02-12T09:30:00Z',
+    updatedAt: '2026-02-24T12:20:00Z'
+  },
+  {
+    id: 'prod_114',
+    sku: 'FIT-BOTTLE-014',
+    name: 'ThermoFlask Insulated Stainless Steel Bottle 32oz',
+    description: 'Double-wall vacuum insulated water bottle keeping drinks cold for 24 hours or hot for 12 hours. Leak-proof straw lid included.',
+    category: 'Fitness & Outdoor',
+    price: 27.99,
+    stock: 120,
+    rating: 4.9,
+    reviewCount: 450,
+    tags: ['water-bottle', 'thermo', 'fitness', 'insulated', 'outdoor'],
+    imageUrl: 'https://images.unsplash.com/photo-1602143407151-7111542de6e8?auto=format&fit=crop&w=800&q=80',
+    isFeatured: false,
+    attributes: [
+      { key: 'Capacity', value: '32 oz / 950 ml' },
+      { key: 'Insulation', value: '24h Cold / 12h Hot' },
+      { key: 'Material', value: '18/8 Stainless Steel' }
+    ],
+    createdAt: '2026-02-14T15:00:00Z',
+    updatedAt: '2026-02-24T14:00:00Z'
+  },
+  {
+    id: 'prod_115',
+    sku: 'OFFICE-DESK-015',
+    name: 'Motorized Dual-Motor Electric Standing Desk 55x28',
+    description: 'Heavy-duty steel frame standing desk with quiet dual motors, 4 memory height presets, and cable management tray.',
+    category: 'Office Essentials',
+    price: 399.00,
+    originalPrice: 459.00,
+    stock: 9,
+    rating: 4.8,
+    reviewCount: 88,
+    tags: ['standing-desk', 'office', 'furniture', 'ergonomic', 'motorized'],
+    imageUrl: 'https://images.unsplash.com/photo-1595515106969-1ce29566ff1c?auto=format&fit=crop&w=800&q=80',
+    isFeatured: true,
+    attributes: [
+      { key: 'Height Range', value: '27" - 48"' },
+      { key: 'Lift Capacity', value: '220 lbs' },
+      { key: 'Desktop Size', value: '55" x 28"' }
+    ],
+    createdAt: '2026-02-15T11:20:00Z',
+    updatedAt: '2026-02-24T16:00:00Z'
+  },
+  {
+    id: 'prod_116',
+    sku: 'ACC-WALLET-016',
+    name: 'RFID Blocking Minimalist Carbon Wallet',
+    description: 'Slim aerospace aluminum and carbon fiber cardholder holding up to 12 cards with integrated cash clip and RFID shielding.',
+    category: 'Accessories',
+    price: 34.99,
+    originalPrice: 44.99,
+    stock: 0, // Out of stock to test filter
+    rating: 4.3,
+    reviewCount: 95,
+    tags: ['wallet', 'rfid', 'accessories', 'carbon-fiber', 'slim'],
+    imageUrl: 'https://images.unsplash.com/photo-1627123424574-724758594e93?auto=format&fit=crop&w=800&q=80',
+    isFeatured: false,
+    attributes: [
+      { key: 'Card Capacity', value: '1 to 12 Cards' },
+      { key: 'Protection', value: 'RFID / NFC Blocking' },
+      { key: 'Weight', value: '55g' }
+    ],
+    createdAt: '2026-02-16T12:00:00Z',
+    updatedAt: '2026-02-24T16:30:00Z'
+  },
+  {
+    id: 'prod_117',
+    sku: 'AUDIO-EAR-017',
+    name: 'TrueBuds Air Wireless Earbuds',
+    description: 'Ultra-lightweight wireless earbuds with low-latency gaming mode, dual mic environmental noise cancellation, and IPX5 rating.',
+    category: 'Audio & Wearables',
+    price: 59.00,
+    stock: 110,
+    rating: 4.5,
+    reviewCount: 168,
+    tags: ['earbuds', 'wireless', 'audio', 'bluetooth', 'ipx5'],
+    imageUrl: 'https://images.unsplash.com/photo-1590658268037-6bf12165a8df?auto=format&fit=crop&w=800&q=80',
+    isFeatured: false,
+    attributes: [
+      { key: 'Driver Size', value: '12mm Dynamic' },
+      { key: 'Case Battery', value: '30 Hours Total' },
+      { key: 'Latency', value: '45ms Gaming Mode' }
+    ],
+    createdAt: '2026-02-18T10:00:00Z',
+    updatedAt: '2026-02-24T17:00:00Z'
+  },
+  {
+    id: 'prod_118',
+    sku: 'ELEC-DRONE-018',
+    name: 'SkyFlyer Mini 4K Drone with Gimbal',
+    description: 'Under 249g ultra-light folding drone with 3-axis motorized gimbal, 4K HDR camera, 31-min flight time, and auto-return GPS.',
+    category: 'Electronics',
+    price: 499.00,
+    originalPrice: 549.00,
+    stock: 6,
+    rating: 4.9,
+    reviewCount: 54,
+    tags: ['drone', '4k', 'camera', 'gps', 'gadget'],
+    imageUrl: 'https://images.unsplash.com/photo-1527977966376-1c8408f9f108?auto=format&fit=crop&w=800&q=80',
+    isFeatured: true,
+    attributes: [
+      { key: 'Weight', value: '242g (No FAA Reg Required)' },
+      { key: 'Flight Time', value: '31 Minutes' },
+      { key: 'Transmission', value: '10 km HD Video' }
+    ],
+    createdAt: '2026-02-19T14:30:00Z',
+    updatedAt: '2026-02-24T18:00:00Z'
+  },
+  {
+    id: 'prod_119',
+    sku: 'FIT-BAND-019',
+    name: 'FlexFit Heavy Duty Resistance Bands Set',
+    description: '5-color coded latex resistance bands ranging from 10 lbs to 150 lbs total, with door anchor, handles, and ankle straps.',
+    category: 'Fitness & Outdoor',
+    price: 29.99,
+    stock: 140,
+    rating: 4.6,
+    reviewCount: 290,
+    tags: ['fitness', 'workout', 'resistance-bands', 'home-gym', 'exercise'],
+    imageUrl: 'https://images.unsplash.com/photo-1517838277536-f5f99be501cd?auto=format&fit=crop&w=800&q=80',
+    isFeatured: false,
+    attributes: [
+      { key: 'Resistance Range', value: '10 - 150 lbs' },
+      { key: 'Set Includes', value: '5 Bands, 2 Handles, Door Anchor' },
+      { key: 'Material', value: '100% Natural Latex' }
+    ],
+    createdAt: '2026-02-20T09:00:00Z',
+    updatedAt: '2026-02-24T19:00:00Z'
+  },
+  {
+    id: 'prod_120',
+    sku: 'HOME-VAC-020',
+    name: 'RoboClean S8 Smart Robot Vacuum & Mop',
+    description: '3D obstacle avoidance robot vacuum with 6000Pa extreme suction, sonic mopping, auto-empty dock, and LiDAR laser navigation.',
+    category: 'Home & Smart Living',
+    price: 649.00,
+    originalPrice: 799.00,
+    stock: 15,
+    rating: 4.9,
+    reviewCount: 78,
+    tags: ['robot-vacuum', 'smart-home', 'cleaning', 'lidar', 'mop'],
+    imageUrl: 'https://images.unsplash.com/photo-1558317374-067fb5f30001?auto=format&fit=crop&w=800&q=80',
+    isFeatured: true,
+    attributes: [
+      { key: 'Suction Power', value: '6000 Pa' },
+      { key: 'Navigation', value: 'LiDAR + Reactive 3D' },
+      { key: 'Dustbag Capacity', value: '2.5 Liters' }
+    ],
+    createdAt: '2026-02-21T10:15:00Z',
+    updatedAt: '2026-02-24T20:00:00Z'
+  }
+];

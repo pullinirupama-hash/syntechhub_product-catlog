@@ -1,0 +1,6 @@
+{
+  "name": "Product Catalog Management API",
+  "description": "RESTful API and management platform for product catalog with MongoDB aggregation, search, pagination, validation, and API security.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
